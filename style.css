@@ -42,7 +42,7 @@ h1 em, h2 em { color: var(--pink); font-style: normal; }
 .hero-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 22px; }
 .button { display: inline-flex; min-height: 46px; align-items: center; justify-content: center; gap: 17px; padding: 0 18px; border-radius: 7px; font-size: 12px; font-weight: 800; transition: transform .2s, box-shadow .2s; }
 .button:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(0,0,0,.2); }
-.button-primary { background: var(--yellow); color: #241d39; }
+.button-primary { background: #fde88b; color: #241d39; }
 .button span { font-size: 17px; }
 .text-link { color: #ded8eb; font-size: 11px; }
 .text-link:hover { color: var(--yellow); }
